@@ -28,6 +28,23 @@
 # Order doesn't matter — the site sorts by date. Newest-first is just tidier.
 # ─────────────────────────────────────────────────────────────────────────────
 
+- id: dececchi-2026-long
+  type: article
+  year: 2026
+  month: 12
+  title: "The long and short of it: evidence for flight duration constraints in early paravians"
+  authors:
+    - Dececchi, T. Alexander
+    - Habib, Michael B.
+    - Hartman, Scott
+    - Larsson, Hans C. E.
+    - Pittman, Michael
+  journal: BMC Ecology and Evolution
+  doi: 10.1186/s12862-026-02629-2
+  themes: [flight]
+  selected: true
+  review: Added from the early-access version (21 Dec 2026). Add volume and article number (pages) once the final version is out.
+
 - id: hartman-2015-using
   type: abstract
   year: 2015
