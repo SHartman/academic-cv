@@ -44,6 +44,23 @@
   themes: [flight]
   selected: true
   review: Added from the early-access version (21 Dec 2026). Add volume and article number (pages) once the final version is out.
+  caption: Figure 1. Estimated climb-out potential, maximum flight performance, and cost of transport for three *Microraptor* specimens of increasing body size. Support for regular flight weakens as size increases.
+  abstract: >-
+    Powered flight is suspected to have enabled modern birds to shape global ecosystems, thus its
+    origins but also its sustainment and refinement are important areas of research. Here, we
+    re-evaluated the ability of early pennaraptorans to not just generate powered flight but to
+    sustain it by examining (1): available muscle power output and maximum flight performance and
+    (2) the energetic cost of transport. This allows us to make pronouncements of not only when
+    powered flight evolved, but when it became a regular part of the locomotory repertoire of early
+    paravian theropods. We find that the Late Jurassic *Anchiornis* – and probably other
+    anchiornithines – do not meet criteria for sustained flight. We recover specific lift estimates
+    below what would be required for thrust and weight support generation when modeling these
+    animals as powered flyers, and we further estimate high costs of transport. We conclude that
+    they were unlikely to have been volant much, if at all. In contrast, the Early Cretaceous
+    dromaeosaurid *Microraptor* appears to have been a functionally flapping flyer with the capacity
+    to achieve sufficient minimal power requirements for climb-out and relatively efficient,
+    persistent flight. Our results strengthen the existing hypothesis that *Microraptor* and
+    avialans evolved powered flight independently.
 
 - id: hartman-2015-using
   type: abstract
