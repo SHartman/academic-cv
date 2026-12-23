@@ -8,6 +8,10 @@
 # `npm run add-paper -- <DOI> --news` writes one of these for you.
 # ─────────────────────────────────────────────────────────────────────────────
 
+- date: 2026-12-21
+  text: New in *BMC Ecology and Evolution* with Alex Dececchi, Michael Pittman and colleagues. *Microraptor* could likely sustain powered flight, but *Anchiornis* could not.
+  link: /publications/dececchi-2026-long/
+
 - date: 2026-10
   text: This site has been rebuilt from the ground up, with an up-to-date publication list.
 
